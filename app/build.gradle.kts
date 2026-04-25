@@ -38,14 +38,16 @@ android {
 
 dependencies {
 
-    implementation(libs.appcompat)
-    implementation(libs.material)
-    implementation(libs.activity)
-    implementation(libs.constraintlayout)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.ext.junit)
-    androidTestImplementation(libs.espresso.core)
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
 
-    implementation(libs.room.runtime)
-    annotationProcessor( libs.room.compiler)
+    def room_version:string ="2.6.1"
+
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor"andrioidx.room:room-compiler:$room_version"
 }
